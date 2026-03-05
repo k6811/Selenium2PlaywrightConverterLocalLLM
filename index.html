@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selenium to Playwright Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>B.L.A.S.T. Converter</h1>
+        <div class="header-info">
+            <span id="model-status" style="font-size: 0.75rem; color: var(--text-secondary);">Ollama: llama3.2</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="panel">
+            <div class="panel-header">
+                <span class="panel-title">Selenium Java (TestNG)</span>
+                <span style="font-size: 0.7rem; color: var(--text-secondary);">Input Source</span>
+            </div>
+            <textarea id="input-code" placeholder="Paste your Selenium Java code here..."></textarea>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header">
+                <span class="panel-title">Playwright TS</span>
+                <span style="font-size: 0.7rem; color: var(--text-secondary);">Generated Logic</span>
+            </div>
+            <textarea id="output-code" readonly placeholder="Resulting Playwright code will appear here..."></textarea>
+        </div>
+    </main>
+
+    <div class="controls">
+        <button id="convert-btn">Convert to Playwright</button>
+        <button id="save-btn" disabled>Save to Local</button>
+    </div>
+
+    <div id="status-bar" class="status"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+node_modules/
+.env
+.tmp/
+converted_tests/
+*.log
+.DS_Store
